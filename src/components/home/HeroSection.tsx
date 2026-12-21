@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { Icon } from "@/components/ui/Icon";
-import { siteContact, telLink } from "@/config/contact";
+// import { siteContact, telLink } from "@/config/contact";
 
 const headline = ["Voice agents that", "answer, resolve,", "and hand off."];
 const bars = Array.from({ length: 36 }, (_, i) => 18 + ((i * 37) % 62));
@@ -113,6 +113,7 @@ export function HeroSection() {
               </Link>
             </div>
 
+            {/* Direct phone number commented out
             <p className="h-fade mt-8 flex items-center gap-2 text-sm text-[#F4EDE0]/55">
               <Icon name="phone-call" size={18} className="text-[#FF6B5B]" />
               Prefer to talk?
@@ -123,6 +124,7 @@ export function HeroSection() {
                 {siteContact.phone1.display}
               </a>
             </p>
+            */}
           </div>
         </div>
 

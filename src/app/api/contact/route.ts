@@ -74,7 +74,8 @@ export async function POST(request: Request) {
         return NextResponse.json(
           {
             success: false,
-            message: "We couldn't send your enquiry just now. Please call or WhatsApp us instead.",
+            // message: "We couldn't send your enquiry just now. Please call or WhatsApp us instead.",
+            message: "We couldn't send your enquiry just now. Please try again later.",
           },
           { status: 502 }
         );
@@ -92,7 +93,8 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("[Contact API Error]", error instanceof Error ? error.message : "Unknown error");
     return NextResponse.json(
-      { success: false, message: "Something went wrong. Please try again or call us." },
+      // { success: false, message: "Something went wrong. Please try again or call us." },
+      { success: false, message: "Something went wrong. Please try again." },
       { status: 500 }
     );
   }

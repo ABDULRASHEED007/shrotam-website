@@ -4,8 +4,9 @@ import { ContactPhones } from "@/components/contact/ContactPhones";
 
 export const metadata: Metadata = {
   title: "Contact",
+  // description: "Talk to SHROTAM about AI voice agents. Send an enquiry, call or message us on WhatsApp.",
   description:
-    "Talk to SHROTAM about AI voice agents. Send an enquiry, call or message us on WhatsApp.",
+    "Talk to SHROTAM about AI voice agents. Send an enquiry through our contact form.",
 };
 
 export default function ContactPage() {

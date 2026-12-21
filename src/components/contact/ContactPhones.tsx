@@ -2,10 +2,10 @@
 
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
-import { Icon } from "@/components/ui/Icon";
-import { siteContact, sitePhones, telLink, whatsAppLink, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
+// import { Icon } from "@/components/ui/Icon";
+// import { siteContact, sitePhones, telLink, whatsAppLink, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
 
-const labels = ["Sales & demos", "Product enquiries"];
+// const labels = ["Sales & demos", "Product enquiries"];
 
 export function ContactPhones() {
   const root = useRef<HTMLElement>(null);
@@ -15,13 +15,13 @@ export function ContactPhones() {
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         gsap.from(".cp-in", { y: 40, opacity: 0, duration: 0.9, stagger: 0.1, ease: "power3.out" });
-        gsap.to(".cp-ring", { scale: 1.6, opacity: 0, duration: 2.2, repeat: -1, stagger: 0.7, ease: "power1.out" });
+        // gsap.to(".cp-ring", { scale: 1.6, opacity: 0, duration: 2.2, repeat: -1, stagger: 0.7, ease: "power1.out" });
       });
     },
     { scope: root }
   );
 
-  const hasEmail = !siteContact.email.startsWith("[");
+  // const hasEmail = !siteContact.email.startsWith("[");
 
   return (
     <aside ref={root} className="relative overflow-hidden bg-[#141213] px-4 pb-16 pt-32 text-[#F4EDE0] sm:px-10 lg:sticky lg:top-0 lg:h-screen lg:px-14 lg:pt-36">
@@ -35,12 +35,15 @@ export function ContactPhones() {
             Prefer to talk it through?
           </h1>
           <p className="cp-in mt-5 max-w-sm text-[#F4EDE0]/70">
-            Call or message us about any of our voice-agent products. Or use the form and
-            we&apos;ll come back to you.
+            {/* Call or message us about any of our voice-agent products. Or use the form and
+            we&apos;ll come back to you. */}
+            Tell us about any of our voice-agent products using the form and we&apos;ll come back
+            to you.
           </p>
         </div>
 
         <div className="mt-10 space-y-4 lg:mt-auto">
+          {/* Direct phone numbers, Call/WhatsApp links, and email commented out
           {sitePhones.map((p, i) => (
             <div key={p.e164Digits} className="cp-in rounded-3xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur">
               <div className="flex items-center gap-4">
@@ -76,6 +79,7 @@ export function ContactPhones() {
               <Icon name="mail" size={20} /> {siteContact.email}
             </a>
           )}
+          */}
           <p className="cp-in text-xs text-[#F4EDE0]/45">We reply to written enquiries within one business day.</p>
         </div>
       </div>

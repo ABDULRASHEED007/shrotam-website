@@ -1,4 +1,4 @@
-import { siteContact, telLink, whatsAppLink } from "./contact";
+// import { siteContact, telLink, whatsAppLink } from "./contact";
 
 export interface SiteConfig {
   name: string;
@@ -7,14 +7,14 @@ export interface SiteConfig {
   description: string;
   url: string;
   contact: {
-    email: string;
-    phone: string;
-    phone2: string;
-    phoneTel: string;
-    phone2Tel: string;
-    whatsapp: string;
-    whatsappUrl: string;
-    whatsapp2Url: string;
+    // email: string;
+    // phone: string;
+    // phone2: string;
+    // phoneTel: string;
+    // phone2Tel: string;
+    // whatsapp: string;
+    // whatsappUrl: string;
+    // whatsapp2Url: string;
     address: string;
     consultationUrl: string;
   };
@@ -37,14 +37,14 @@ export const siteConfig: SiteConfig = {
     "SHROTAM builds and deploys intelligent voice agents for inbound support, outbound sales, collections, loyalty, appointments, and IVR replacement — with knowledge grounding, human handoff, and production security controls.",
   url: "[CONFIGURE: https://your-official-domain.com]",
   contact: {
-    email: siteContact.email,
-    phone: siteContact.phone1.display,
-    phone2: siteContact.phone2.display,
-    phoneTel: telLink(siteContact.phone1),
-    phone2Tel: telLink(siteContact.phone2),
-    whatsapp: siteContact.phone1.display,
-    whatsappUrl: whatsAppLink(siteContact.phone1),
-    whatsapp2Url: whatsAppLink(siteContact.phone2),
+    // email: siteContact.email,
+    // phone: siteContact.phone1.display,
+    // phone2: siteContact.phone2.display,
+    // phoneTel: telLink(siteContact.phone1),
+    // phone2Tel: telLink(siteContact.phone2),
+    // whatsapp: siteContact.phone1.display,
+    // whatsappUrl: whatsAppLink(siteContact.phone1),
+    // whatsapp2Url: whatsAppLink(siteContact.phone2),
     address: "[CONFIGURE: Registered or principal business address]",
     consultationUrl: "/contact",
   },
@@ -62,4 +62,4 @@ export const siteConfig: SiteConfig = {
   ],
 };
 
-export { siteContact };
+// export { siteContact };

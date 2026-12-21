@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
-import { siteContact, telLink } from "@/config/contact";
+// import { siteContact, telLink } from "@/config/contact";
 
 const product = [
   { label: "Solutions", href: "/solutions" },
@@ -29,10 +29,12 @@ export function Footer() {
             <p className="font-display text-2xl font-semibold leading-snug tracking-tight">
               AI voice agents that answer, resolve and hand off.
             </p>
+            {/* Direct phone numbers commented out
             <div className="mt-6 space-y-1 font-mono text-sm text-[#F4EDE0]/60">
               <a href={telLink(siteContact.phone1)} className="block hover:text-[#FF6B5B]">{siteContact.phone1.display}</a>
               <a href={telLink(siteContact.phone2)} className="block hover:text-[#FF6B5B]">{siteContact.phone2.display}</a>
             </div>
+            */}
           </div>
 
           <nav className="md:col-span-3 md:col-start-7" aria-label="Product">

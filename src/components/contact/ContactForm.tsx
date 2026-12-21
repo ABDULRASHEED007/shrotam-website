@@ -52,7 +52,8 @@ export function ContactForm() {
       setForm(initial);
       setState("done");
     } catch {
-      setMessage("Network problem. Please try again, or call us.");
+      // setMessage("Network problem. Please try again, or call us.");
+      setMessage("Network problem. Please try again.");
       setState("error");
     }
   }
@@ -65,9 +66,12 @@ export function ContactForm() {
         </span>
         <h2 className="mt-8 font-display text-4xl font-semibold tracking-tight text-[#141213]">Thanks, we&apos;ve got it.</h2>
         <p className="mt-4 max-w-md text-[#6B635C]">
-          {delivered
+          {/* delivered
             ? "Someone from the team will reply within one business day. If it's urgent, call or WhatsApp us using the numbers beside this form."
-            : "Your enquiry was received, but this site isn't connected to our inbox yet. To be sure we see it, please call or WhatsApp us using the numbers beside this form."}
+            : "Your enquiry was received, but this site isn't connected to our inbox yet. To be sure we see it, please call or WhatsApp us using the numbers beside this form." */}
+          {delivered
+            ? "Someone from the team will reply within one business day."
+            : "Your enquiry was received, but this site isn't connected to our inbox yet."}
         </p>
         <p className="mt-6 font-mono text-xs text-[#6B635C]">Reference {ref}</p>
         <button

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { Icon } from "@/components/ui/Icon";
-import { siteContact, telLink, whatsAppLink, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
+// import { siteContact, telLink, whatsAppLink, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
 
 export function CtaSection() {
   const root = useRef<HTMLElement>(null);
@@ -64,6 +64,7 @@ export function CtaSection() {
             </div>
           </div>
 
+          {/* Direct phone & WhatsApp cards commented out
           <div className="space-y-3 lg:col-span-5">
             {[siteContact.phone1, siteContact.phone2].map((p) => (
               <div
@@ -86,6 +87,7 @@ export function CtaSection() {
               </div>
             ))}
           </div>
+          */}
         </div>
       </div>
     </section>
